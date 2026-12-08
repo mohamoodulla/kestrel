@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Green Propellants | Kestrel Orbital</title>
+    <meta name="description" content="Kestrel Orbital digitizes the engineering studies behind satellite propulsion systems: faster mission bids, lower development cost, higher fidelity and debris-safe design." />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Doto:wght@500;700&family=Inter+Tight:wght@300;400;500&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <symbol id="logo" viewBox="0 0 100 100">
+        <rect x="6" y="6" width="28" height="88" rx="14" fill="currentColor" />
+        <path d="M84 16 L50 50 L84 84" fill="none" stroke="currentColor" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" />
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 16 16"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.5" /></symbol>
+    </svg>
+
+    <div class="c-loader">
+      <div class="loader-line"><span>Kestrel</span></div>
+      <div class="loader-line"><span>Orbital</span></div>
+      <div class="loader-line"><span class="font-lcd" data-pct>(0%)</span></div>
+    </div>
+
+    <c-header class="c-header">
+      <a href="/" class="header-logo header-anim" aria-label="Kestrel Orbital home"><svg><use href="#logo" /></svg></a>
+      <div class="nav header-anim">
+        <div class="nav-bar bg-blur">
+          <button class="navtoggle" aria-label="Open menu">
+            <span class="navtoggle-icon"><i></i><i></i><i></i></span>
+            <span class="font-lcd" data-current data-text="Home">Home</span>
+          </button>
+          <a href="mailto:hello@kestrel-orbital.example?subject=Hello%20Kestrel" class="btn btn-accent">
+            <svg class="btn-icon"><use href="#arrow" /></svg>
+            <span class="btn-separator"></span>
+            <span class="btn-title font-lcd">Contact us</span>
+          </a>
+        </div>
+        <div class="navlist bg-blur">
+          <div class="navlist-inner">
+            <a href="/#intro" class="navlist-item" data-name="Intro"><span class="font-lcd">01</span><span class="navlist-item-title">Intro</span></a>
+            <a href="/#howItWorks" class="navlist-item" data-name="Our solution"><span class="font-lcd">02</span><span class="navlist-item-title">Our solution</span></a>
+            <a href="/#team" class="navlist-item" data-name="Team"><span class="font-lcd">03</span><span class="navlist-item-title">Team</span></a>
+            <a href="/#partners" class="navlist-item" data-name="Partners"><span class="font-lcd">04</span><span class="navlist-item-title">Partners</span></a>
+            <a href="/#news" class="navlist-item" data-name="News"><span class="font-lcd">05</span><span class="navlist-item-title">News</span></a>
+            <a href="/#events" class="navlist-item" data-name="Events"><span class="font-lcd">06</span><span class="navlist-item-title">Events</span></a>
+            <div class="navsocials"><a href="#" class="font-lcd">LinkedIn ↗</a><c-time class="font-lcd"></c-time></div>
+          </div>
+        </div>
+      </div>
+    </c-header>
+
+    <main id="swup" class="transition-fade">
+      <article class="section article light" data-label="News" data-header-dark>
+        <div class="container">
+          <div class="article-head">
+            <div class="article-meta font-lcd"><span>November 2026</span><span>R&amp;D</span><span>6 min read</span></div>
+            <c-reveal class="h-xl">Green Propellants: Rethinking Our Feed System Models and Our R&amp;D Roadmap</c-reveal>
+          </div>
+          <c-prllx class="article-cover" data-speed="8" data-scale="1.1"><img src="/assets/flow/gallery-2.webp" alt="Ion thruster firing in a vacuum chamber" /></c-prllx>
+          <div class="article-body">
+            <p>Hydrazine has powered satellites for six decades. It is reliable, well understood and supported by a deep supplier base. It is also toxic, expensive to handle and increasingly restricted. As agencies and operators push toward low-toxicity “green” propellants, every assumption baked into a feed system design has to be revisited.</p>
+            <p>That is exactly the kind of change that breaks spreadsheet-driven engineering. Densities, viscosities, ignition temperatures and material compatibilities all shift, and the knock-on effects ripple through tank sizing, line diameters, valve selection and thermal control.</p>
+            <h2>Modelling propellants as data, not documents</h2>
+            <p>Inside Kestrel Flow, each propellant is a structured model rather than a datasheet. When an engineer switches a mission from hydrazine to an ADN- or HAN-based blend, the core engine re-runs the sizing chain automatically and flags every component whose qualification no longer holds.</p>
+            <p>Over the next twelve months our R&amp;D programme focuses on three areas: higher-fidelity two-phase flow models for cold-gas systems, a qualified-component library for green monopropellant thrusters, and tighter coupling with thermal analysis tools.</p>
+            <h2>Working with mission partners</h2>
+            <p>We are opening our pilot programme to a small number of satellite integrators. Pilot partners get early access to the green-propellant models and help us validate them against real flight hardware. If that sounds like you, get in touch.</p>
+            <a href="/#news" class="back-link font-lcd"><svg><use href="#arrow" /></svg>Back to news</a>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="c-footer dark">
+      <div class="container footer-top">
+        <p class="h-s footer-tagline">Digitizing the engineering studies for satellite propulsion systems</p>
+        <nav class="footer_nav">
+          <a href="/#intro"><span class="font-lcd">Intro</span></a>
+          <a href="/#howItWorks"><span class="font-lcd">How it works</span></a>
+          <a href="/#team"><span class="font-lcd">Team</span></a>
+          <a href="/#partners"><span class="font-lcd">Partners</span></a>
+          <a href="/#news"><span class="font-lcd">News</span></a>
+          <a href="mailto:hello@kestrel-orbital.example"><span class="font-lcd">Contact us</span></a>
+        </nav>
+        <nav class="footer_nav">
+          <a href="#"><span class="font-lcd">Legal notice</span></a>
+          <a href="#"><span class="font-lcd">Terms &amp; conditions</span></a>
+          <a href="#"><span class="font-lcd">Data privacy</span></a>
+        </nav>
+        <nav class="footer_nav"><a href="#"><span class="font-lcd">LinkedIn ↗</span></a></nav>
+      </div>
+      <div class="container footer-bottom">
+        <svg class="footer-logo"><use href="#logo" /></svg>
+        <div class="footer-word">Kestrel<br />Orbital</div>
+      </div>
+      <div class="container footer-legal font-lcd">
+        <span>© 2026 Kestrel Orbital. All rights reserved.</span>
+        <c-time></c-time>
+        <span>Assets generated with Google Flow</span>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
